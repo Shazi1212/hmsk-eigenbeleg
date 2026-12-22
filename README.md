@@ -5,6 +5,8 @@ receipt German tax offices accept as an exception, as a PDF in your browser.
 
 **Use it free:** https://hmsk.life/tools/eigenbeleg/
 
+[![Eigenbeleg Generator: screenshot](https://hmsk.life/assets/images/tools/eigenbeleg.png)](https://hmsk.life/tools/eigenbeleg/)
+
 ## What it does
 
 - A form with every field an Eigenbeleg needs: issuer, date, payee, line items with gross amounts, payment method,
